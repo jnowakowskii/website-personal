@@ -23,7 +23,7 @@
 
 html {
     font-family: "Jersey 10";
-    font-size: 2.2rem;
+    font-size: 2.3rem;
     margin: 0;
     padding: 0;
     width: 100%;
@@ -193,7 +193,7 @@ footer p {
 }
 
 .about-intro {
-    max-width: 740px;
+    max-width: 780px;
     margin: 0 auto 35px;
     text-align: center;
     line-height: 1.25;
