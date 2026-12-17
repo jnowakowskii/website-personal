@@ -1,10 +1,12 @@
 @import url("https://fonts.googleapis.com/css2?family=Jersey+10&display=swap");
 
 @media screen and (min-width: 769px) {
-
-
     .navigation-menu {
         display: flex;
+    }
+
+    .mobile-br {
+        display: none;
     }
 }
 
