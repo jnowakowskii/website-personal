@@ -197,6 +197,7 @@ footer p {
     margin: 0 auto 35px;
     text-align: center;
     line-height: 1.25;
+    margin-bottom: 1rem;
 }
 
 .about-grid {
@@ -316,7 +317,7 @@ footer p {
     grid-template-columns: auto 1fr;
     column-gap: 24px;
     row-gap: 16px;
-    align-items: baseline;
+    align-items: center;
     font-size: 0.95rem;
     line-height: 1.2;
     transition: transform 0.15s ease, box-shadow 0.15s ease;
@@ -330,6 +331,24 @@ footer p {
 .contact-label {
     color: #000;
     white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-icon {
+    width: 16px;
+    height: 16px;
+    margin-inline: 1px;
+    flex-shrink: 0;
+    display: block;
+}
+
+.contact-icon--lg {
+    width: 18px;
+    height: 18px;
+    margin-inline: 0;
+    transform: translateY(1px);
 }
 
 .contact-link {
