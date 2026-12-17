@@ -50,10 +50,20 @@
         justify-content: center;
     }
 
+    .hero-section {
+        min-height: calc(100vh - 7rem);
+        padding-top: 0;
+        padding-bottom: 2rem;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
     .project-grid {
         grid-template-columns: 1fr;
         width: 90%;
-        margin: 2rem auto;
+        margin: 2rem auto 0;
     }
 
     .project-card {

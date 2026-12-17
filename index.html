@@ -13,6 +13,8 @@
     <script src="js/h2animations.js" defer></script>
     <script src="js/reveal.js" defer></script>
     <script src="js/parallax.js" defer></script>
+    <script src="js/age.js" defer></script>
+    <script src="js/spacing.js" defer></script>
 </head>
 
 <body>
@@ -31,36 +33,39 @@
     </nav>
 
     <main>
-        <h1 class="reveal">strona główna</h1>
-        <p class="reveal">
-            Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
-            faucibus ex sapien vitae pellentesque sem placerat. In id cursus
-            mi pretium tellus duis convallis. Tempus leo eu aenean sed diam
-            urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum
-            egestas. Iaculis massa nisl malesuada lacinia integer nunc
-            posuere. Ut hendrerit semper vel class aptent taciti sociosqu.
-            Ad litora torquent per conubia nostra inceptos himenaeos. Lorem
-            ipsum dolor sit amet consectetur adipiscing elit. Quisque
-            faucibus ex sapien vitae pellentesque sem placerat. In id cursus
-            mi pretium tellus duis convallis. Tempus leo eu aenean sed diam
-            urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum
-            egestas. Iaculis massa nisl malesuada lacinia integer nunc
-            posuere. Ut hendrerit semper vel class aptent taciti sociosqu.
-            Ad litora torquent per conubia nostra inceptos himenaeos. Lorem
-            ipsum dolor sit amet consectetur adipiscing elit. Quisque
-            faucibus ex sapien vitae pellentesque sem placerat. In id cursus
-            mi pretium tellus duis convallis. Tempus leo eu aenean sed diam
-            urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum
-            egestas. Iaculis massa nisl malesuada lacinia integer nunc Ad
-            litora torquent per conubia nostra inceptos himenaeos. Lorem
-            ipsum dolor sit amet consectetur adipiscing elit. Quisque
-            faucibus ex sapien vitae pellentesque sem placerat. In id cursus
-            mi pretium tellus duis convallis. Tempus leo eu aenean sed diam
-            urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum
-            egestas. Iaculis massa nisl malesuada lacinia integer nunc
-            posuere. Ut hendrerit semper vel class aptent taciti sociosqu.
-            Ad litora torquent per conubia nostra inceptos himenaeos.
-        </p>
+        <div class="hero-section">
+            <h1 class="reveal">jakubnowakowski.com</h1>
+            <section class="about-section" aria-label="o mnie">
+                <p class="about-intro reveal">
+                    cześć, jestem kuba. miło mi cię poznać.<br>mam <span id="age"></span> lat i studiuję informatykę na
+                    politechnice
+                    gdańskiej.<br>
+                    lubię pisać minimalistyczne, szybkie narzędzia i aplikacje.<br>poniżej znajdziesz trochę więcej o
+                    mnie i
+                    moje
+                    projekty.
+                </p>
+                <div class="about-grid">
+                    <article class="about-card reveal">
+                        <h3 class="about-card-title">kod / technologie</h3>
+                        <p>głównie c i c++.</p>
+                        <p>w projektach też odrobina rusta i pythona.</p>
+                        <p>podstawy php i sql.<br>asemblera też pisałem.</p>
+                    </article>
+                    <article class="about-card reveal">
+                        <h3 class="about-card-title">poza kodem</h3>
+                        <p>ekonomia, głównie rynki akcji i krypto.</p>
+                        <p>do tego matematyka, sporty siłowe i nieco kalisteniki.</p>
+                    </article>
+                    <article class="about-card reveal">
+                        <h3 class="about-card-title">info</h3>
+                        <p>gdańsk, polska</p>
+                        <p>politechnika gdańska</p>
+                        <p>języki: <br>polski, angielski</p>
+                    </article>
+                </div>
+            </section>
+        </div>
 
         <h2 id="projekty" class="reveal">projekty</h2>
         <div class="project-grid">
